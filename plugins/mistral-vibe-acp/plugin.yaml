@@ -1,0 +1,18 @@
+name: mistral-vibe-acp
+kind: model-provider
+version: "1.1.0"
+description: Local Mistral Vibe ACP with streaming and Hermes-owned tool calls. Integrates by capability, so Vibe upgrades keep working while the integration seams are intact.
+author: local
+requires_hermes: ">=0.23.4"
+config_schema:
+  thinking:
+    type: string
+    default: "off"
+    choices:
+      - "off"
+      - "low"
+      - "medium"
+      - "high"
+      - "max"
+      - "follow_hermes"
+    description: Default thinking/reasoning level for Mistral Vibe ACP ("off" disables thinking where supported and clamps to lowest tier like "low" on GLM-5.3; "follow_hermes" follows agent.reasoning_effort).

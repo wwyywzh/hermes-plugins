@@ -1,0 +1,9 @@
+name: usage
+
+version: "1.0.0"
+
+description: >
+  Token & web-tool usage statistics as a unified agent-plugin package:
+  read-only state.db accounting backend (APIRouter mounted at
+  /api/plugins/usage by the local server) plus the desktop UI half
+  (right pane + status-bar chip) under desktop/plugin.js.

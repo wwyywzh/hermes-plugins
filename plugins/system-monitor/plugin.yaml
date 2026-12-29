@@ -1,0 +1,7 @@
+name: system-monitor
+version: "1.0.0"
+description: >
+  macOS resource monitor: CPU / GPU / memory / disk / network / temperature /
+  top processes, as a desktop right-side pane plus a status-bar chip.
+  Read-only sampling via psutil, macmon and ioreg; dashboard API at
+  /api/plugins/system-monitor.

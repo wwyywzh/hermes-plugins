@@ -1,0 +1,5 @@
+name: lid-awake
+version: "1.0.0"
+description: >
+  Toggle macOS "prevent sleep" (pmset disablesleep) from the desktop status bar.
+  Dashboard API at /api/plugins/lid-awake plus a status-bar chip.

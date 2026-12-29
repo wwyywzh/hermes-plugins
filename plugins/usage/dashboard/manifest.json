@@ -1,0 +1,8 @@
+{
+  "name": "usage",
+  "label": "Usage",
+  "description": "Token & web tool usage statistics backend (read-only state.db accounting)",
+  "version": "1.0.0",
+  "icon": "Graph",
+  "api": "plugin_api.py"
+}
